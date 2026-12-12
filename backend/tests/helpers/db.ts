@@ -7,7 +7,8 @@ let sharedTestPrisma: PrismaClient | null = null;
 export function getTestPrisma(): PrismaClient {
   if (!sharedTestPrisma) {
     const env = loadEnvConfig();
-    if (!env.DATABASE_URL.includes('event_booking_test')) {
+    const databaseName = new URL(env.DATABASE_URL).pathname;
+    if (databaseName !== '/event_booking_test') {
       throw new Error(
         'Refusing to run integration tests against a non-test database.'
       );

@@ -14,7 +14,9 @@ export const registerBodySchema = z.object({
   password: z
     .string({ required_error: 'Password is required' })
     .min(8, 'Password must be at least 8 characters')
-    .max(128, 'Password must be at most 128 characters')
+    .refine((value) => Buffer.byteLength(value, 'utf8') <= 72, {
+      message: 'Password must be at most 72 bytes in UTF-8',
+    })
     .refine((value) => value.trim().length >= 8, {
       message: 'Password cannot be only whitespace',
     }),
