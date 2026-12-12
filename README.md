@@ -132,4 +132,4 @@ AI helped draft the first version of several files and tests. Reviewing the subm
 
 [Selected prompt examples](prompts/selected-examples.md)
 
-[Development sequence](docs/development-history.md) · [AI session records](prompts/)
+[Development sequence](docs/development-history.md) 
