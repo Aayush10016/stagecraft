@@ -1,6 +1,6 @@
 import { FormEvent, useState } from 'react';
 import { Navigate, useNavigate } from 'react-router-dom';
-import { Sparkles, Ticket } from 'lucide-react';
+import { Ticket } from 'lucide-react';
 import { ApiClientError } from '../api/client';
 import { EventPosterArt } from '../components/ui/EventPosterArt';
 import { useToast } from '../components/ui/ToastProvider';
@@ -103,22 +103,17 @@ export function AuthPage() {
                 stagecraft
               </span>
               <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-muted">
-                CURATED LIVE TICKETING
+                EVENT TICKETS
               </span>
             </div>
           </div>
 
           <div className="space-y-4">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-marigold/20 px-3.5 py-1 text-xs font-semibold text-pine">
-              <Sparkles className="h-3.5 w-3.5 text-terracotta" />
-              Real-time seat locking · Zero overselling
-            </span>
             <h1 className="font-display text-4xl sm:text-5xl font-extrabold leading-[1.05] text-pine">
-              Passes crafted for unforgettable nights out.
+              Book tickets for upcoming events.
             </h1>
             <p className="text-base text-muted max-w-lg leading-relaxed">
-              Discover concerts, theatre revivals, engineering summits, and
-              floodlight finals—book numbered passes with instant inventory locks.
+              Find concerts, theatre, conferences, and sports events. Sign in to book or manage your tickets.
             </p>
           </div>
 

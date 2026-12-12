@@ -4,7 +4,8 @@ The [GitHub Actions workflow](https://github.com/Aayush10016/stagecraft/actions)
 
 | Check | December 12, 2026 audit |
 |---|---|
-| Backend unit tests, before the password-validation change | 29 passed |
+| Backend unit tests, including UTF-8 password limit tests | 31 passed |
+| Backend TypeScript check | Passed |
 | Frontend component tests | 9 passed |
 | PostgreSQL integration tests | 28 skipped during setup because the local database was unavailable |
 

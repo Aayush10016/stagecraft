@@ -79,17 +79,15 @@ export function HomeHeroBanner({
           <div className="lg:col-span-7 space-y-5">
             <div className="inline-flex items-center gap-2 rounded-full bg-white/15 backdrop-blur-sm px-3.5 py-1.5 text-xs font-semibold tracking-wide text-amber-200">
               <span className="h-2 w-2 rounded-full bg-amber-300 animate-pulse" />
-              SEASON 2026–27 · LIVE BOX OFFICE OPEN
+              BOX OFFICE
             </div>
 
             <h1 className="font-display text-3xl sm:text-5xl font-extrabold leading-[1.06] text-white">
-              Front-row energy, locked the instant you tap.
+              Upcoming events
             </h1>
 
             <p className="text-sm sm:text-base text-white/85 max-w-xl leading-relaxed">
-              From symphonic synth nights at NMACC Mumbai to floodlight finals
-              in Hyderabad—browse live seat inventory and claim your pass in
-              seconds.
+              Check seat availability and book tickets for upcoming events.
             </p>
 
             {/* Live Season Pulse Pills */}
