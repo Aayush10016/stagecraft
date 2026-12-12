@@ -13,6 +13,22 @@ Stagecraft is an event booking app built with React, Tailwind CSS, Express, and 
 
 The listings are fictional. No payments are collected.
 
+## Screenshots
+
+Captured during development using the local sample catalog.
+
+**Event catalog and search filters**
+
+![Event catalog](docs/screenshots/event-catalog.png)
+
+**Booking two tickets**
+
+![Booking drawer](docs/screenshots/booking-drawer.jpg)
+
+**Managing events and inventory**
+
+![Admin console](docs/screenshots/admin-console.png)
+
 ## Run locally
 
 Install Node.js 22 and Docker Compose. Run the following from the repository root.
