@@ -1,8 +1,10 @@
-# AI session records
+# Stagecraft AI session records
 
-| Tool | Assessment work | Record |
+[Read selected original prompt excerpts and technical restatements](selected-examples.md).
+
+| Tool | Assessment work | Complete session record |
 |---|---|---|
-| Google Antigravity | Implementation, tests, and browser checks | Original session export pending |
-| ChatGPT / Codex | Deployment, repository updates, and submission review | Original session export or share link pending |
+| Google Antigravity | Implementation, tests, and browser checks | Pending |
+| ChatGPT / Codex | Deployment, repository updates, and submission review | Pending |
 
-Use one original export or public share link per assessment session. The assignment permits redactions for credentials, personal information, and local file paths. It requires the remainder of each included conversation to be preserved. The paraphrased examples in the project README are part of the AI usage disclosure.
+Incubyte requires a complete original export or public share link for every assessment session. Permitted redactions cover credentials, personal information, and local file paths. The selected examples are a quick reference. The complete records are still required.

@@ -130,10 +130,6 @@ RETURNING email, role;
 
 AI helped draft the first version of several files and tests. Reviewing the submission exposed two things that still had to be checked directly: whether the uploaded Git history showed the test-first sequence, and whether the PostgreSQL tests had actually run. The test report distinguishes executed checks from checks that require a database.
 
-Examples of development directions, paraphrased for this README:
-
-- Write booking tests for simultaneous requests competing for the final seats. Check the returned statuses and remaining inventory.
-- Store the booking total at purchase time so an admin’s price change leaves previous bookings intact.
-- Test owner-only cancellation and confirm that a second cancellation leaves seat inventory unchanged.
+[Selected prompt examples](prompts/selected-examples.md)
 
 [Development sequence](docs/development-history.md) · [AI session records](prompts/)
