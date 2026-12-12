@@ -1,6 +1,6 @@
 # Selected Stagecraft prompts
 
-Each original is an excerpt from an actual project request. The technical restatement explains the same request in engineering terms. Complete session records are tracked in the [AI session index](README.md).
+Each original is an excerpt from an actual project request. The technical restatement explains the same request in engineering terms.
 
 ## Test-driven development · Antigravity
 
