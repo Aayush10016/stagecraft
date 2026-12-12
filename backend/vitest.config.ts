@@ -1,0 +1,15 @@
+import { defineConfig } from 'vitest/config';
+import dotenv from 'dotenv';
+import path from 'path';
+
+dotenv.config({ path: path.resolve(__dirname, '.env.test'), override: true });
+
+export default defineConfig({
+  test: {
+    globals: true,
+    environment: 'node',
+    fileParallelism: false,
+    include: ['tests/**/*.test.ts'],
+    clearMocks: true,
+  },
+});

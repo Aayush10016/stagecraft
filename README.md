@@ -1,4 +1,4 @@
-# STAGECRAFT - Live Event Box Office (Event Ticket Booking System)
+# STAGECRAFT — Live Event Box Office (Event Ticket Booking System)
 
 A full-stack **Event Ticket Booking System** engineered with **Clean Layered Architecture**, **SOLID** principles, **atomic PostgreSQL seat locking**, **strict Red-Green-Refactor TDD**, and a tactile **"Obsidian Stage & Brass Foil"** React + Tailwind UI.
 
@@ -37,7 +37,7 @@ PostgreSQL acquires a row-level lock on the target event row, serializes concurr
 
 Similarly, `cancelBookingAtomically` uses a conditional `UPDATE bookings SET status = 'CANCELLED' WHERE id = $1 AND user_id = $2 AND status = 'CONFIRMED'` inside a transaction before restoring `seats_available`, preventing double-cancellation seat inflation.
 
-### 3. Design Direction - "Obsidian Stage & Brass Foil"
+### 3. Design Direction — "Obsidian Stage & Brass Foil"
 Designed as an atmospheric backstage pass & box-office ledger on deep obsidian charcoal (`#0B0C10`) and smoked graphite (`#13151C`), accented with brushed champagne brass (`#E8B84B`) and coral-tangerine (`#FF5A36`). Features interactive cursor-tracking spotlight ticket cards, holographic metallic security strips, live capacity scarcity gauges, a 3D tilting VIP pass preview on sign-in, deterministic SVG barcodes, and rotated `CANCELLED / VOID` stamps.
 
 ---
@@ -125,29 +125,29 @@ The seed also creates eight sample events and one sample booking.
 
 ## Test Suite Execution Summary
 
-### Backend (`backend/` - `npm run typecheck && npm test`)
+### Backend (`backend/` — `npm run typecheck && npm test`)
 - **TypeScript (`tsc --noEmit`):** 0 errors
 - **Test Files:** **9 / 9 passed**
 - **Test Cases:** **57 / 57 passed**
-  - `tests/unit/auth.service.test.ts` (4 tests) - email normalization, duplicate email rejection, generic 401 login errors
-  - `tests/unit/auth.middleware.test.ts` (5 tests) - Bearer token parsing, JWT verification, `requireAdmin` RBAC
-  - `tests/unit/jwt.token.service.test.ts` (4 tests) - token round-trip, wrong secret, expired/malformed rejection
-  - `tests/unit/money.test.ts` (4 tests) - integer-cent normalization, multiplication without IEEE-754 drift
-  - `tests/unit/event.service.test.ts` (6 tests) - code normalization, upcoming sort, date/price validation, self-update vs collision
-  - `tests/unit/booking.service.test.ts` (6 tests) - price snapshot, insufficient seats, past event guard, owner-only cancel
-  - `tests/integration/auth.integration.test.ts` (9 tests) - real PostgreSQL registration, role self-escalation prevention, login, `/me`
-  - `tests/integration/events.integration.test.ts` (10 tests) - RBAC, unique `eventCode`, combinable search filters, cascade delete
-  - `tests/integration/bookings.integration.test.ts` (9 tests) - invalid ticket counts, price snapshot immutability, parallel `Promise.all` oversell prevention, `add-seats`, owner-only cancellation & double-cancel guard
+  - `tests/unit/auth.service.test.ts` (4 tests) — email normalization, duplicate email rejection, generic 401 login errors
+  - `tests/unit/auth.middleware.test.ts` (5 tests) — Bearer token parsing, JWT verification, `requireAdmin` RBAC
+  - `tests/unit/jwt.token.service.test.ts` (4 tests) — token round-trip, wrong secret, expired/malformed rejection
+  - `tests/unit/money.test.ts` (4 tests) — integer-cent normalization, multiplication without IEEE-754 drift
+  - `tests/unit/event.service.test.ts` (6 tests) — code normalization, upcoming sort, date/price validation, self-update vs collision
+  - `tests/unit/booking.service.test.ts` (6 tests) — price snapshot, insufficient seats, past event guard, owner-only cancel
+  - `tests/integration/auth.integration.test.ts` (9 tests) — real PostgreSQL registration, role self-escalation prevention, login, `/me`
+  - `tests/integration/events.integration.test.ts` (10 tests) — RBAC, unique `eventCode`, combinable search filters, cascade delete
+  - `tests/integration/bookings.integration.test.ts` (9 tests) — invalid ticket counts, price snapshot immutability, parallel `Promise.all` oversell prevention, `add-seats`, owner-only cancellation & double-cancel guard
 
-### Frontend (`frontend/` - `npm run typecheck && npm test && npm run build`)
+### Frontend (`frontend/` — `npm run typecheck && npm test && npm run build`)
 - **TypeScript (`tsc --noEmit`):** 0 errors
 - **Vite Production Build (`npm run build`):** Succeeded
 - **Test Files:** **4 / 4 passed**
 - **Test Cases:** **9 / 9 passed**
-  - `tests/EventTicketCard.test.tsx` (3 tests) - low-stock badge, `SOLD OUT` disabled state, `EVENT STARTED` disabled state
-  - `tests/BookingDrawer.test.tsx` (2 tests) - quantity stepper `[1, seatsAvailable]` clamping, live total price calculation, submission callback
-  - `tests/BookingPassCard.test.tsx` (2 tests) - inline cancellation confirmation flow, `CANCELLED / VOID` stamp & disabled cancel state
-  - `tests/EventFormDrawer.test.tsx` (2 tests) - client validation feedback, inline server `EVENT_CODE_EXISTS` error surfacing
+  - `tests/EventTicketCard.test.tsx` (3 tests) — low-stock badge, `SOLD OUT` disabled state, `EVENT STARTED` disabled state
+  - `tests/BookingDrawer.test.tsx` (2 tests) — quantity stepper `[1, seatsAvailable]` clamping, live total price calculation, submission callback
+  - `tests/BookingPassCard.test.tsx` (2 tests) — inline cancellation confirmation flow, `CANCELLED / VOID` stamp & disabled cancel state
+  - `tests/EventFormDrawer.test.tsx` (2 tests) — client validation feedback, inline server `EVENT_CODE_EXISTS` error surfacing
 
 ---
 
@@ -173,7 +173,7 @@ The seed also creates eight sample events and one sample booking.
 
 Create a regular account on the live site. The sample catalog includes concerts, theatre, a conference, and a sports event, with available, low-stock, and sold-out listings. Choose an available event, book a pass, then open **My Bookings** to view or cancel it. The listings are fictional and booking a pass does not charge money.
 
-The sample listings can be added to a fresh database by running `scripts/seed-demo-events.sql` after applying migrations. Re-running the script leaves existing listings, seat counts, and bookings intact.
+Add the sample listings to a fresh database by running `scripts/seed-demo-events.sql` after applying migrations, or set `STAGECRAFT_SEED_DEMO_EVENTS=1` for one Vercel deployment. Re-running the script leaves existing listings, seat counts, and bookings intact.
 
 ### Production accounts and admin access
 
@@ -192,4 +192,4 @@ Give reviewers a regular account or have them register from the sign-in page. Sh
 
 ### Deploying on Vercel
 
-In the existing Stagecraft Vercel project, open **Settings  Git** and connect `Aayush10016/stagecraft`. Use the repository root, the Express framework preset, and `main` as the production branch. Keep `DATABASE_URL` and `JWT_SECRET` in Vercel's environment settings. The build bundles the frontend, generates the Prisma client, and applies pending database migrations. Once Git is connected, pushes to `main` deploy to production.
+In the existing Stagecraft Vercel project, open **Settings → Git** and connect `Aayush10016/stagecraft`. Use the repository root, the Express framework preset, and `main` as the production branch. Keep `DATABASE_URL` and `JWT_SECRET` in Vercel's environment settings. The build bundles the frontend, generates the Prisma client, and applies pending database migrations. Once Git is connected, pushes to `main` deploy to production.

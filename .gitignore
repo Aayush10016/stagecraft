@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Test artifacts & coverage
+coverage/
+*.tsbuildinfo
+
+# Generated Prisma client (if output outside node_modules)
+backend/src/generated/
+
+# Deployment and local environment artifacts
+.vercel/
+frontend-assets.json
+.env.*
+!.env.example
+!.env.test.example
