@@ -17,6 +17,10 @@ The listings are fictional. No payments are collected.
 
 Captured during development using the local sample catalog.
 
+**Discover page and quick filters**
+
+![Discover page](docs/screenshots/discover.png)
+
 **Event catalog and search filters**
 
 ![Event catalog](docs/screenshots/event-catalog.png)
@@ -24,6 +28,12 @@ Captured during development using the local sample catalog.
 **Booking two tickets**
 
 ![Booking drawer](docs/screenshots/booking-drawer.jpg)
+
+**Confirmed booking and cancellation control**
+
+![My Bookings showing two confirmed tickets](docs/screenshots/my-bookings.png)
+
+This screenshot is from an earlier interface revision.
 
 **Managing events and inventory**
 
@@ -126,4 +136,4 @@ Examples of development directions, paraphrased for this README:
 - Store the booking total at purchase time so an admin’s price change leaves previous bookings intact.
 - Test owner-only cancellation and confirm that a second cancellation leaves seat inventory unchanged.
 
-[Development sequence](docs/development-history.md)
+[Development sequence](docs/development-history.md) · [AI session records](prompts/)
