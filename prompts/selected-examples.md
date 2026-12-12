@@ -26,6 +26,6 @@ Each original is an excerpt from an actual project request. The technical restat
 
 ## Demo data · ChatGPT / Codex
 
-> I need you to add some events already like 5-6 events in the website alredy so taht way when I submit the prohect the person who reveiws the project can get the full epxerience
+> I need you to add some events already like 5-6 events in the website alredy so that way when I submit the project the person who reveiws the project can get the full epxerience
 
 **Technical restatement:** Seed five or six upcoming events in the deployed demo so reviewers can register and walk through the booking flow without configuring the catalog.
